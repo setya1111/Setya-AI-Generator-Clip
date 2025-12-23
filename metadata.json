@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ViralClip AI - Auto Short Generator",
+  "description": "Transform long-form videos into viral vertical clips for TikTok, Reels, and Shorts using AI-driven viral detection, auto-subtitles, and face-centering.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
